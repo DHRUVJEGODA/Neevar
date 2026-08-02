@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-label="Neevar logo mark">
+  <defs>
+    <linearGradient id="leaf" x1="380" x2="540" y1="112" y2="206" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#477b56" />
+      <stop offset="1" stop-color="#244a35" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="540" fill="none" />
+  <path
+    d="M180 390V150L460 390V150"
+    fill="none"
+    stroke="#1c3d2c"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="36"
+  />
+  <path
+    d="M392 136C456 70 552 92 538 176C526 245 438 250 392 136Z"
+    fill="url(#leaf)"
+  />
+  <path
+    d="M403 143C442 150 483 162 520 181"
+    fill="none"
+    stroke="#dfe8d9"
+    stroke-linecap="round"
+    stroke-width="11"
+  />
+  <path
+    d="M438 166C443 149 452 130 466 112"
+    fill="none"
+    stroke="#dfe8d9"
+    stroke-linecap="round"
+    stroke-width="8"
+    opacity="0.7"
+  />
+</svg>
